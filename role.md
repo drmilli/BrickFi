@@ -1,0 +1,1 @@
+Hi, I recently applied for the Solidity Developer role for BrickFi through Twine and reviewed the BrickFi repository. I’m trying to reconnect with the team because my Twine conversation is no longer visible. Could you please point me to the appropriate contact for the development role?
